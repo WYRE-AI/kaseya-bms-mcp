@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Docker image now runs on Node.js 26 (`node:26-alpine`); Node.js 22 is the minimum.** Node.js 20 reached end of life on 2026-04-30. This releases the Node 26 base image bump merged in #94.
+
 ### Added
 - **Interactive ticket card via MCP Apps (SEP-1865).** `kaseya_bms_get_ticket`
   results now render as an interactive card in MCP Apps hosts (Claude
