@@ -1,7 +1,7 @@
 {
   "name": "@wyre-ai/kaseya-bms-mcp",
   "version": "0.0.0",
-  "description": "Kaseya BMS PSA MCP server for Claude — tickets, accounts, time entries, contracts",
+  "description": "Kaseya BMS PSA MCP server for Claude \u2014 tickets, accounts, time entries, contracts",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -66,5 +66,8 @@
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
+  },
+  "overrides": {
+    "tar@^7.0.0": "^7.5.24"
   }
 }
